@@ -146,3 +146,17 @@ CodeZero VS Code Extension was used during the development of WorkDesk to assist
 ### Independent Verification
 
 The application was developed and tested separately. Backend API workflows, authentication, ticket creation, comments, assignment, and status updates were verified. The React frontend was also tested, and the production build completed successfully.
+
+## Application Screenshots
+
+### 1. Login Page
+![WorkDesk Login](screenshots/01-login.png)
+
+### 2. Employee Dashboard
+![Employee Dashboard](screenshots/02-employee-dashboard.png)
+
+### 3. Support Dashboard
+![Support Dashboard](screenshots/03-support-dashboard.png)
+
+### 4. Resolved Ticket
+![Resolved Ticket](screenshots/04-ticket-resolved.png)
