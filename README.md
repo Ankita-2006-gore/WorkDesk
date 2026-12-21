@@ -112,3 +112,37 @@ The authentication, ticket creation, ticket viewing, comments, assignment, and s
 
 ## Author
 Ankita Gore
+
+## AI Development Experience – CodeZero
+
+CodeZero VS Code Extension was used during the development of WorkDesk to assist with project planning, understanding the application structure, and reviewing development tasks.
+
+### Development Activities
+
+**1. Project Planning**
+- Used CodeZero's feature-planning capability to prepare a two-day development plan.
+- Reviewed the recommended frontend and backend folder structure, npm packages, MongoDB database design, REST API endpoints, React components, and development sequence.
+- The generated plan was used as a reference while developing WorkDesk.
+
+**2. Backend Server Setup Assistance**
+- Asked CodeZero to help implement an Express.js backend server with CORS, dotenv, a health-check API, and unknown-route handling.
+- CodeZero could not access the existing project repository in its build environment, so no files were modified through this activity.
+- The backend server was subsequently developed and tested separately.
+
+**3. Workspace Inspection**
+- Used CodeZero to inspect the WorkDesk workspace at `D:\WorkDesk`.
+- Verified the presence of `backend/src/server.js`, `backend/src/config/db.js`, `.env`, and the models, controllers, and routes folders.
+- CodeZero reported that all requested paths existed. No files were modified during this inspection.
+
+**4. Authentication Implementation Planning**
+- Used CodeZero to prepare an implementation plan for employee registration and login.
+- The plan covered the User model, password hashing with bcryptjs, JWT authentication, validation, duplicate email prevention, and authentication routes.
+- The plan was approved, but implementation could not proceed because the repository was unavailable in CodeZero's build environment.
+
+**5. User Model Development Assistance**
+- Asked CodeZero to create a Mongoose User model with name, email, password, role, and timestamps.
+- CodeZero could not access the project repository, so the model was not created through this activity.
+
+### Independent Verification
+
+The application was developed and tested separately. Backend API workflows, authentication, ticket creation, comments, assignment, and status updates were verified. The React frontend was also tested, and the production build completed successfully.
